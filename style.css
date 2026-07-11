@@ -1,0 +1,16 @@
+.footer {
+    background-color: #343a40;
+    color: #fff;
+    padding: 20px 0;
+}
+
+.footer p {
+    margin-bottom: 0;
+}
+
+li a:hover{
+    background-color: black;
+    color: white !important;
+    border: 6px;
+}
+
